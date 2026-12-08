@@ -14,7 +14,7 @@ def L(u,t): return f'<a href="{u}" rel="noopener">{t}</a>'
 def I(slug,t,rel="../"): return f'<a href="{rel}{slug}/">{t}</a>'
 def table(head,rows):
     return '<div class="tw"><table><thead><tr>'+''.join(f'<th>{h}</th>' for h in head)+'</tr></thead><tbody>'+''.join('<tr>'+''.join(f'<td>{c}</td>' for c in r)+'</tr>' for r in rows)+'</tbody></table></div>'
-def shot(name,alt,cap,rel="../"): return f'<figure class="shot"><img src="{rel}assets/img/guide-{name}.webp" alt="{alt}" width="1280" height="900" decoding="async"><figcaption>{cap} From the Pana Guide.</figcaption></figure>'
+def shot(name,alt,cap,rel="../"): return f'<figure class="shot"><img src="{rel}assets/img/guide-{name}.webp" alt="{alt}" width="1280" height="900"><figcaption>{cap} From the Pana Guide.</figcaption></figure>'
 def faqhtml(f): return '<h2 id="faq">Questions people ask</h2>'+"".join(f"<h3>{q}</h3><p>{a}</p>" for q,a in f)
 PANA_IS=f'''<p>Pana is your right hand: a personal AI with its own private, dedicated computer that runs 24/7. It works in the real apps you connect, such as Gmail, Google Calendar, Google Drive, Slack, Notion and GitHub, remembers your people, projects and preferences, and builds personal tools for you, called {L(TRICKS,"tricks")}. It asks before it sends, pays, posts or deletes. Your Pana can also connect with other people's Panas. You sign in with the Claude or ChatGPT plan you already have, with no API key to manage. Pana is free during its beta and is made by Palo Alto Collaboration Company.</p>'''
 def CTA_MID(h,p): return f'<div class="cta"><h2>{h}</h2><p>{p}</p><a class="btn" href="{CTA}"><span>Try Pana</span>{ARROW}</a></div>'
