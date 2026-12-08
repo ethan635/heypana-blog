@@ -70,9 +70,4 @@ body=f'''<article><p class="paren">Comparison · December 2026</p><h1>Pana vs Me
 ld=[{"@context":"https://schema.org","@type":"Article","headline":art_title,"description":art_desc,"datePublished":"2026-12-08","dateModified":"2026-12-08","image":BASE+"assets/og.jpg","mainEntityOfPage":art_url,"author":{"@type":"Organization","name":"Pana"},"publisher":{"@type":"Organization","name":"Palo Alto Collaboration Company"}},
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faq]}]
 open("pana-vs-meta-muse/index.html","w").write(page(art_title,art_desc,art_url,body,"../",ld,"article"))
-idx=f'''<section class="hero"><h1>The Pana blog</h1><p class="lede">Comparisons, how-tos and answers about getting a personal AI to do real work.</p></section>
-<ul class="cards"><li><a href="pana-vs-meta-muse/"><span class="paren">Comparison</span><h2>Pana vs Meta Muse</h2><p>{art_desc}</p></a></li></ul>
-<div class="cta"><h2>Your right hand.</h2><a class="btn" href="{CTA}"><span>Get Pana</span>{ARROW}</a></div>'''
-open("index.html","w").write(page("Pana blog: personal AI comparisons and how-tos","Comparisons, how-tos and answers about Pana, your personal AI right hand.",BASE,idx,"",[{"@context":"https://schema.org","@type":"Blog","name":"Pana blog","url":BASE}]))
-open("sitemap.xml","w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{BASE}</loc><lastmod>2026-12-08</lastmod></url><url><loc>{art_url}</loc><lastmod>2026-12-08</lastmod></url></urlset>\n')
-open("robots.txt","w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n")
+exec(open('posts.py').read())
