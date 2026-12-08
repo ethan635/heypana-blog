@@ -1,0 +1,43 @@
+@font-face{font-family:"Zodiak";src:url(fonts/font-81bf124d1741.woff2) format("woff2");font-weight:400;font-display:block}
+@font-face{font-family:"JetBrains Mono";src:url(fonts/font-14425ba9c695.woff2) format("woff2");font-weight:400}
+@font-face{font-family:"InterB";src:url(fonts/font-8909904ab6c8.woff2) format("woff2");font-weight:400}
+@font-face{font-family:"InterB";src:url(fonts/font-f3779f1efccc.woff2) format("woff2");font-weight:500}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip}
+body{background:#F9F8F6;color:#0E0F0C;font-family:"InterB",Inter,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.6}
+a{color:inherit}
+h1,h2,h3{font-family:"Zodiak",Georgia,serif;font-weight:400}
+.topbar{position:relative;height:90px}
+.brandmark{position:absolute;top:28px;left:32px;font:400 28px/1 "Zodiak",Georgia,serif;color:#1b2330;text-decoration:none}
+.brandmark b{font-weight:400;color:#2e5c8a}
+.tn{position:absolute;top:22px;right:32px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:#0E0F0C;color:#F9F8F6;border-radius:999px;padding:12px 22px;font-size:15px;font-weight:500;text-decoration:none}
+.btn svg{width:18px;height:18px}
+.wrap{max-width:720px;margin:0 auto;padding:0 24px}
+.hero{text-align:center;padding:40px 0 24px}
+.hero h1{font-size:56px;letter-spacing:-.04em;line-height:1.05}
+.lede{font-size:16px;font-weight:500;color:#0E0F0Caa;margin-top:20px}
+.paren{font-family:"JetBrains Mono",monospace;font-size:13px;color:#6B99C6;letter-spacing:0}
+.cards{list-style:none;margin-top:48px}
+.cards li{border-top:1px solid #1b233012;padding:28px 0}
+.cards a{text-decoration:none}
+.cards h2{font-size:32px;letter-spacing:-.03em;line-height:1.15;margin:6px 0 8px}
+.cards p{color:#0E0F0Caa}
+article h1{font-size:52px;letter-spacing:-.04em;line-height:1.05;margin:16px 0 20px}
+article h2{font-size:34px;letter-spacing:-.03em;line-height:1.15;margin:56px 0 16px}
+article h3{font-size:22px;letter-spacing:-.02em;margin:28px 0 8px}
+article p,article li{font-size:17px;margin-bottom:14px}
+article ul{padding-left:20px}
+article a{color:#2e5c8a;text-underline-offset:3px}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid #1b233012;vertical-align:top}
+th{font-weight:500;color:#747c88;font-size:13px}
+.cta{background:#F2F0EC;border-radius:24px;padding:36px;text-align:center;margin:56px 0}
+.cta h2{margin:0 0 10px}
+.cta .btn{margin-top:18px;color:#F9F8F6}
+.pana-footer{margin-top:120px;background:#F2F0EC;color:#1b2330;padding:52px 32px 32px}
+.footer-wordmark{font:400 38px/1 "Zodiak",Georgia,serif;letter-spacing:-.04em;text-decoration:none}
+.footer-wordmark span{color:#6b99c6}
+.footer-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;border-top:1px solid #1b233012;margin-top:40px;padding-top:24px;font-size:12px;color:#68717a}
+.footer-bottom a{color:#68717a;margin-left:16px}
+@media(max-width:600px){.brandmark{top:20px;left:20px;font-size:24px}.tn{top:14px;right:20px}.hero h1,article h1{font-size:38px}article h2{font-size:28px}th,td{padding:8px 6px;font-size:14px}}
