@@ -10,7 +10,7 @@ def page(title,desc,url,body,rel,ld,ogtype="website"):
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{html.escape(title)}"><meta name="twitter:description" content="{html.escape(desc)}"><meta name="twitter:image" content="{BASE}assets/og.jpg">
 <link rel="preload" href="{rel}assets/fonts/font-81bf124d1741.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{rel}assets/blog.css">
 {"".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld)}
-</head><body><header class="topbar"><a class="brandmark" href="{rel}">Pana<b>.</b></a><nav class="tn"><a class="btn" href="{CTA}"><span>Get Pana</span>{ARROW}</a></nav></header>
+</head><body><header class="topbar"><a class="brandmark" href="{rel}">Pana<b>.</b></a><nav class="tn"><a class="btn" href="{CTA}"><span>Join the waitlist</span>{ARROW}</a></nav></header>
 <main class="wrap">{body}</main>
 <footer class="pana-footer"><a class="footer-wordmark" href="{CTA}">Pana<span>.</span></a><div class="footer-bottom"><span>Made by Palo Alto Collaboration Company</span><span><a href="https://www.heypana.ai/pana-privacy">Privacy</a><a href="https://www.heypana.ai/pana-terms">Terms</a></span></div></footer></body></html>'''
 

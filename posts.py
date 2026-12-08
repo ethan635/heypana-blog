@@ -14,11 +14,11 @@ def L(u,t): return f'<a href="{u}" rel="noopener">{t}</a>'
 def I(slug,t,rel="../"): return f'<a href="{rel}{slug}/">{t}</a>'
 def table(head,rows):
     return '<div class="tw"><table><thead><tr>'+''.join(f'<th>{h}</th>' for h in head)+'</tr></thead><tbody>'+''.join('<tr>'+''.join(f'<td>{c}</td>' for c in r)+'</tr>' for r in rows)+'</tbody></table></div>'
-def shot(name,alt,cap,rel="../"): return f'<figure class="shot"><img src="{rel}assets/img/guide-{name}.webp" alt="{alt}" width="1280" height="900" loading="lazy"><figcaption>{cap} From the Pana Guide.</figcaption></figure>'
+def shot(name,alt,cap,rel="../"): return f'<figure class="shot"><img src="{rel}assets/img/guide-{name}.webp" alt="{alt}" width="1280" height="900" decoding="async"><figcaption>{cap} From the Pana Guide.</figcaption></figure>'
 def faqhtml(f): return '<h2 id="faq">Questions people ask</h2>'+"".join(f"<h3>{q}</h3><p>{a}</p>" for q,a in f)
 PANA_IS=f'''<p>Pana is your right hand: a personal AI with its own private, dedicated computer that runs 24/7. It works in the real apps you connect, such as Gmail, Google Calendar, Google Drive, Slack, Notion and GitHub, remembers your people, projects and preferences, and builds personal tools for you, called {L(TRICKS,"tricks")}. It asks before it sends, pays, posts or deletes. Your Pana can also connect with other people's Panas. You sign in with the Claude or ChatGPT plan you already have, with no API key to manage. Pana is free during its beta and is made by Palo Alto Collaboration Company.</p>'''
 def CTA_MID(h,p): return f'<div class="cta"><h2>{h}</h2><p>{p}</p><a class="btn" href="{CTA}"><span>Try Pana</span>{ARROW}</a></div>'
-CTA_END=f'<div class="cta"><h2>Your right hand.</h2><p>Free during the beta. Bring your Claude or ChatGPT plan.</p><a class="btn" href="{CTA}"><span>Get Pana</span>{ARROW}</a></div>'
+CTA_END=f'<div class="cta"><h2>Your right hand.</h2><p>Free during the beta. Bring your Claude or ChatGPT plan.</p><a class="btn" href="{CTA}"><span>Join the waitlist</span>{ARROW}</a></div>'
 POSTS=[]
 def post(slug,kind,h1,title,desc,lede,body,faq,sources):
     url=BASE+slug+"/"
@@ -279,7 +279,7 @@ P={p[0]:p for p in POSTS}
 cards="".join(f'<li><a href="{s}/"><span class="paren">{P[s][1]}</span><h2>{P[s][2]}</h2><p>{P[s][3]}</p></a></li>' for s in order)
 idx=f'''<section class="hero"><h1>The Pana blog</h1><p class="lede">Hand off the work you keep putting off. Real cases, honest comparisons and step-by-step guides for getting more done with Pana.</p></section>
 <ul class="cards">{cards}</ul>
-<div class="cta"><h2>Your right hand.</h2><a class="btn" href="{CTA}"><span>Get Pana</span>{ARROW}</a></div>'''
+<div class="cta"><h2>Your right hand.</h2><a class="btn" href="{CTA}"><span>Join the waitlist</span>{ARROW}</a></div>'''
 open("index.html","w").write(page("Pana blog: AI personal assistant comparisons and guides","Hand off the work you keep putting off. Real cases, honest comparisons and step-by-step guides for getting more done with Pana.",BASE,idx,"",[{"@context":"https://schema.org","@type":"Blog","name":"Pana blog","url":BASE,"publisher":{"@type":"Organization","name":"Palo Alto Collaboration Company"},"blogPost":[{"@type":"BlogPosting","headline":P[s][2],"url":BASE+s+"/"} for s in order]}]))
 open("sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+f'<url><loc>{BASE}</loc><lastmod>{DATE}</lastmod></url>'+"".join(f'<url><loc>{BASE}{s}/</loc><lastmod>{DATE}</lastmod></url>' for s in order)+'</urlset>\n')
 open("robots.txt","w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n")
