@@ -48,3 +48,4 @@ figure.shot img{width:100%;height:auto;border-radius:16px;border:1px solid #0E0F
 figure.shot figcaption{font-size:13px;color:#0E0F0C99;margin-top:8px}
 .toc{border:1px solid #0E0F0C14;border-radius:16px;padding:16px 20px;margin:24px 0}
 .toc ol{margin:6px 0 0 18px}.toc li{font-size:14px;margin:2px 0}.toc a{text-decoration:none}
+.shot.phone{max-width:340px;margin-left:auto;margin-right:auto}.shot.phone figcaption{text-align:center}.prompt{border-left:3px solid #0E0F0C;padding:10px 16px;margin:16px 0;background:#0E0F0C08;border-radius:0 10px 10px 0;font-style:italic}

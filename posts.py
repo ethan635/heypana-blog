@@ -273,8 +273,135 @@ f'''{H("best","What is the best AI personal assistant in 2026?")}
 ("Who makes Pana?","Palo Alto Collaboration Company.")],
 [("OpenAI, “Introducing dots”",DOTS),("OpenAI, “Bringing dots to more people in ChatGPT”",DOTS_PLUS),("Anthropic, “Introducing Claude Duet”",DUET),("Grok, “Introducing Grok Bot”",GB),("Meta, Muse",MUSE)])
 
+# ---------------- Tutorials ----------------
+def ph(n,alt,cap,w=800,h=1600): return f'<figure class="shot phone"><img src="../assets/img/guide-app-{n}.webp" alt="{alt}" width="{w}" height="{h}"><figcaption>{cap} From the Pana Guide.</figcaption></figure>'
+def Q(t): return f'<blockquote class="prompt">{t}</blockquote>'
+GUIDE="https://pana-guide.surge.sh/"
+post("how-to-use-pana","Guide","How to use Pana: get started with your AI right hand",
+"How to use Pana: a getting started guide to your AI right hand | Pana",
+"How to use Pana, step by step: activate it, connect Claude or ChatGPT, connect your apps, give it a first job, set a routine and tune Settings.",
+"New to Pana? This guide walks you from invitation to a first useful result in about ten minutes. Each part has the short answer and a prompt you can copy.",
+f'''{H("what","What is Pana?")}{PANA_IS}
+{H("activate","How do you activate your Pana?")}
+<p>Open the link in your invitation email and sign in with the exact address it was sent to. Your Pana is set aside for that email and runs on its own dedicated computer. You can use it on the web or in the Pana app for iPhone and Android. No invitation yet? Join the waitlist at {L(CTA,"heypana.ai")} and you will get one in a coming batch.</p>
+<p>Once you are in, give your Pana a name, a tone and a voice. It is yours, so make it sound like someone you want to work with.</p>
+{ph("act-4","Pana chat where the user names their Pana, sets its tone and changes its voice","Name your Pana and pick its tone and voice.")}
+{H("brain","How do you connect your Claude or ChatGPT plan?")}
+<p>Pana thinks with the AI plan you already pay for. When it asks, pick Claude (Pro or Max) or ChatGPT, sign in to that account, copy the code it shows and paste it back into Pana. There is no API key to create and nothing extra to pay.</p>
+{ph("cc-2","Pana screen, step 2: Sign in to your Claude or ChatGPT account","Sign in to your Claude or ChatGPT account.")}
+{H("apps","How do you connect your apps?")}
+<p>Open the Settings trick and scroll to Connections. Tap Connect next to Gmail, Google Calendar, Google Drive, Slack, Notion, GitHub and more, then press Allow on the app's own page. Your password stays with the app. For anything not on the list, just ask in chat.</p>
+{Q("Help me with my inbox.")}
+<p>Pana points you to the right connection and walks you through it.</p>
+{ph("app-2","Pana screen, step 2: Approve on the app's own page","Approve on the app's own page. It lists exactly what Pana may do.")}
+{H("first","How do you give Pana its first job?")}
+<p>Write it the way you would ask a capable assistant: one plain sentence, with what you want back and where to stop.</p>
+{Q("What needs a reply today? Draft answers for the three most important ones, but don't send anything.")}
+<p>Pana reads your inbox, drafts the replies and shows them to you. It always checks with you before it sends, pays, posts or deletes anything.</p>
+{CTA_MID("Ready for your first handoff?","Free during the beta. Bring your Claude or ChatGPT plan.")}
+{H("routine","How do you set your first routine?")}
+<p>A routine is a job Pana does on a schedule. Say the job and the time in one sentence, approve the plan, and it runs on Pana's own computer, even while your phone is off.</p>
+{Q("Every weekday at 8, send me a short brief: today's meetings, emails that need me, and anything due this week.")}
+{ph("act-5","Pana chat suggesting a first routine","Pana suggests a first routine right after setup.")}
+{H("memory","How does Pana remember you?")}
+<p>Pana keeps notes on your people, projects and preferences as you work together, so you do not repeat yourself. Ask what it remembers at any time, and ask it to forget anything you like. Everything stays on your private instance.</p>
+{Q("Remember that I prefer morning meetings and never book anything on Friday afternoons.")}
+{H("settings","Which settings should you set first?")}
+<p>Open the Settings trick and spend five minutes on three things: your timezone, quiet hours (for example 10 PM to 8 AM) and proactivity (Minimal, Balanced or Always on). Balanced is a good place to start. You can also change any of these by asking in chat.</p>
+{H("next","What should you try next?")}
+<ul><li>Hand off real work: read {I("how-to-use-pana-as-a-personal-agent","how to use Pana as a personal agent")}.</li>
+<li>Build a tool of your own: read {I("how-to-build-your-own-tools-with-pana","how to build your own tools with Pana")}.</li>
+<li>See how Pana compares in {I("best-ai-personal-assistants-2026","the best AI personal assistants in 2026")}.</li></ul>''',
+[("Do I need an invitation to use Pana?","Yes, Pana is invite only during the beta. Join the waitlist at heypana.ai to get one."),
+("Which AI plan do I need?","A paid Claude plan (Pro or Max) or a paid ChatGPT plan. Pana signs in to it, with no API key."),
+("Does Pana work on my phone?","Yes. Use the Pana app for iPhone and Android, or the web. Your Pana is the same everywhere."),
+("How much does Pana cost?","Pana is free during its beta. You bring your own Claude or ChatGPT plan.")],
+[("Pana Guide, Activate your Pana",GUIDE+"activate-your-pana.html"),("Pana Guide, Connect an app",GUIDE+"connect-an-app.html"),("Pana Guide, Set up Settings",GUIDE+"set-up-settings.html")])
+
+post("how-to-use-pana-as-a-personal-agent","Guide","How to use Pana as a personal agent",
+"How to use Pana as a personal agent: hand off real work and routines | Pana",
+"How to use Pana as a personal AI agent: hand off errands in your own apps, decide what it may do, put work on a schedule and work with other people's Panas.",
+"A personal agent does real work for you, in your own accounts, while you get on with your day. This guide shows how to hand Pana that kind of work, with prompts you can copy.",
+f'''{H("what","What is a personal AI agent, and is Pana one?")}
+<p>A personal AI agent is software that does errands for you with your own accounts, not just answers questions. Pana is one. It runs on a private computer of its own around the clock, works in the apps you connect, and reports back in chat.</p>
+{shot("works","Pana Guide chapter showing how Pana plans and acts in your real tools","How Pana works: you ask, it acts in your real tools and reports back.")}
+{H("handoff","How do you hand Pana a real errand?")}
+<p>Say the outcome you want, the apps it should use, and where it should stop. Pana plans, does the work and shows you the result.</p>
+{Q("Find a 30 minute slot next week that works for me and the three people on this thread, and draft the invite. Don't send it yet.")}
+{Q("Go through my Drive and collect every contract that renews in the next 90 days into one table with dates and amounts.")}
+{Q("Read the last two weeks of the #launch channel in Slack and write me a one page status with open questions.")}
+{H("ask","When does Pana ask you first?")}
+<p>Pana checks with you before it sends, pays, posts or deletes anything. You see the draft or the action, then say yes, change it, or stop. Reading, sorting, researching and drafting happen without interrupting you.</p>
+{H("schedule","How do you put work on a schedule?")}
+<p>Turn any errand into a routine by adding a time. Pana shows the plan, you approve it, and it appears as Active in the Routines trick. Each run lands in chat or in a trick.</p>
+{Q("Every Monday at 8, send me the top 5 things competitors changed last week.")}
+{ph("rtn-1","Pana chat setting up a weekly routine","Set a routine in one sentence.")}
+{ph("rt-1","The Routines list with Morning brief, Inbox sweep and Weekly review","All your routines in one place.",390,844)}
+<p>Not sure where to start? Scroll to the bottom of the Routines trick for ready made ones such as Daily briefing, Important news of the day and Weekly journal, and tap Add. You can pause or stop any routine from its detail page.</p>
+{ph("rt-3","Suggested routines: Daily briefing, Important news of the day, Weekly journal","Ready made routines to start from.",390,520)}
+{CTA_MID("Hand off the work you keep putting off.","Free during the beta.")}
+{H("memory","How does Pana learn how you like things done?")}
+<p>Tell it once. Pana remembers your people, projects and preferences and uses them next time, so a follow up like "send it to the usual list" just works.</p>
+{Q("When I say the team, I mean the five people in the Monday product meeting.")}
+{H("phone","How do you hand off work from your phone?")}
+<p>Use the Pana app for iPhone or Android, type or talk. With the Whisper trick you tap once and speak, and Pana answers out loud while it does the job.</p>
+{Q("Add eggs to my shopping list, remind me tomorrow to book the dentist, and remind me tonight to call my aunt.")}
+{H("others","Can your Pana work with other people's Panas?")}
+<p>Yes. Invite the people you work with to your Circle, and your Pana can coordinate with theirs, for example to find a time or share a tool you both use. Pana still checks with you before anything leaves your side.</p>
+{H("ideas","What can you hand off this week?")}
+<ul><li>A morning brief of meetings, emails and deadlines.</li>
+<li>A weekly sweep of your inbox for anything waiting on you.</li>
+<li>Research on a trip, a purchase or a vendor, with a short recommendation.</li>
+<li>A tracker that Pana keeps up to date, built as a trick. See {I("how-to-build-your-own-tools-with-pana","how to build your own tools with Pana")}.</li></ul>''',
+[("What is a personal AI agent?","Software that does errands for you in your own accounts, not just answers questions. Pana is one, and runs on its own computer 24/7."),
+("Will Pana send emails without asking?","No. Pana checks with you before it sends, pays, posts or deletes anything."),
+("Do routines run when my phone is off?","Yes. Routines run on Pana's own computer, so they keep going while your phone or laptop is off."),
+("Is my data private?","Yes. Each Pana runs on its own private, dedicated instance.")],
+[("Pana Guide, Set up and use routines",GUIDE+"routines.html"),("Pana Guide, Connect an app",GUIDE+"connect-an-app.html"),("Pana Guide, Talk to Pana by voice",GUIDE+"voice.html")])
+
+post("how-to-build-your-own-tools-with-pana","Guide","How to build your own tools with Pana",
+"How to build your own tools with Pana: make a trick in a message | Pana",
+"How to build your own app with AI in Pana: describe a trick, let Pana build it, refine it, put it to work with routines, and share it with a link.",
+"With Pana you can turn an idea into a working tool in a few minutes, with no code. These tools are called tricks. This guide shows how to build one, improve it and share it.",
+f'''{H("what","What is a trick?")}
+<p>A trick is a small app Pana builds for you: a tracker, a dashboard, a planner, a game. It lives in your Pana app with its own screen and saved data, kept private on your instance. Pana can use it too, so the tool and your right hand work together.</p>
+{shot("tricks","Pana Guide chapter showing how to build a trick in four steps","Build a trick: describe it, Pana builds it, try it, refine it.")}
+{H("describe","How do you describe the tool you want?")}
+<p>Say what it should do and what you want to see. Rough is fine.</p>
+{Q("Build me a reading tracker with a shelf view and a weekly goal.")}
+{ph("bld-1","Pana screen, step 1: Describe it","Step 1: describe it in your own words.")}
+{H("build","What happens while Pana builds it?")}
+<p>Pana designs the screens, wires up the data and tests it. When it is ready, the trick appears in your launcher on its own.</p>
+{ph("bld-2","Pana screen, step 2: Let Pana build it","Step 2: Pana builds and tests it.")}
+{H("refine","How do you change it?")}
+<p>Open it, use it and tell Pana what to change, the way you would talk to a designer.</p>
+{Q("Make the chart weekly and add a button to mark a book as finished.")}
+{ph("bld-3","Pana screen, step 3: Try it and refine","Step 3: try it and refine.")}
+{CTA_MID("Have an idea for a tool?","Describe it once. Pana builds it for you.")}
+{H("work","How do you put a trick to work?")}
+<p>Connect it to your apps, feed it on a schedule with a routine, or use it from chat.</p>
+{Q("Every Friday, log my workouts from my calendar into my training tracker and tell me how the week went.")}
+{ph("bld-4","Pana screen, step 4: Put it to work","Step 4: put it to work with routines and your apps.")}
+{H("ideas","What can you build?")}
+<ul><li><strong>At work:</strong> a deal pipeline, a hiring board, a launch checklist, a weekly metrics dashboard.</li>
+<li><strong>At home:</strong> a budget, a meal planner, a family calendar, a habit tracker.</li>
+<li><strong>For fun:</strong> a reading log, a movie list, a small game.</li></ul>
+<p>Prefer to start from something ready? Browse the {L(TRICKS,"trick catalog")} and ask Pana to install one, then make it yours.</p>
+{H("share","How do you share a trick?")}
+<p>Ask Pana to share it. Get a link, and anyone with a Pana installs their own empty copy, with none of your data. Or send it to someone directly, and you both use the same trick with the same data.</p>
+{Q("I want to share my Budget trick.")}
+{ph("shr-1","Pana screen: ask Pana to share a trick","Ask Pana to share a trick by link or directly.")}
+{H("tips","What makes a good trick?")}
+<ul><li>Solve one job well, then grow it.</li><li>Say what you want to see on screen, not how to build it.</li><li>Pair it with a routine so it stays up to date without you.</li></ul>
+<p>New to Pana? Start with {I("how-to-use-pana","how to use Pana")}.</p>''',
+[("Do I need to code to build a trick?","No. You describe it in a message and Pana builds, tests and installs it."),
+("Where does a trick's data live?","On your private Pana instance. Shared links never include your data."),
+("Can I change a trick later?","Yes. Ask Pana in chat, at any time."),
+("Can a trick replace a paid app?","Often, yes. Many people build a tracker or dashboard that fits exactly how they work instead of paying for a generic one.")],
+[("Pana Guide, Build a trick",GUIDE+"build-a-trick.html"),("Pana Guide, Share a trick",GUIDE+"share-a-trick.html"),("Pana trick catalog",TRICKS)])
+
 # ---------------- Index, sitemap ----------------
-order=["best-ai-personal-assistants-2026","pana-vs-chatgpt-dots","pana-vs-claude-duet","pana-vs-grok-bot","pana-vs-meta-muse"]
+order=["how-to-use-pana","how-to-use-pana-as-a-personal-agent","how-to-build-your-own-tools-with-pana","best-ai-personal-assistants-2026","pana-vs-chatgpt-dots","pana-vs-claude-duet","pana-vs-grok-bot","pana-vs-meta-muse"]
 P={p[0]:p for p in POSTS}
 cards="".join(f'<li><a href="{s}/"><span class="paren">{P[s][1]}</span><h2>{P[s][2]}</h2><p>{P[s][3]}</p></a></li>' for s in order)
 idx=f'''<section class="hero"><h1>The Pana blog</h1><p class="lede">Hand off the work you keep putting off. Real cases, honest comparisons and step-by-step guides for getting more done with Pana.</p></section>
